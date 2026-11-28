@@ -3,6 +3,7 @@
   "displayName": "Superstitions",
   "description": "A warm, low vibrancy theme made to turn invisible. Uses semantic styling for consistent UI and syntax across languages.",
   "version": "3.1.0",
+  "license": "MIT",
   "icon": "",
   "publisher": "aidenhillar",
   "engines": {
@@ -28,5 +29,26 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/aiden-hill-ar/Superstitions-theme.git"
+  },
+  "homepage": "https://aiden-hill-ar.github.io/Superstitions-Website/",
+  "bugs": {
+    "url": "https://github.com/aiden-hill-ar/Superstitions-theme/issues"
+  },
+  "keywords": [
+    "theme",
+    "dark",
+    "light",
+    "low contrast",
+    "warm",
+    "minimal",
+    "comfort",
+    "calm",
+    "color"
+  ],
+  "pricing": "Free",
+  "qna": "marketplace",
+  "galleryBanner": {
+    "color": "#1e2438",
+    "theme": "dark"
   }
 }

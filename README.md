@@ -6,8 +6,8 @@
 
 ## Installation
 
-Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=aidenhillar.superstitions) or:
-- Press `Cmd + P` and type `ext install aidenhillar.superstitions` or with vsix file:
+- Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=aidenhillar.superstitions) or,
+- Press `Cmd + P` and type `ext install aidenhillar.superstitions` or with vsix file,
 - Press `Cmd + Shift + P`, type `Extensions: Install from VSIX`, and then select the vsix file
 
 
@@ -44,5 +44,7 @@ Things about Superstitions:
 - Related code is styled similarly. For example, an html tag and the declaration of variables are the same color (`<div>, const`) because they both signal the start of a new element/value.
 
 ---
+If you enjoy Superstitions, a rating on [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=aidenhillar.superstitions) would help a lot!
 
-The Superstitions Project was created in April 2026 by Aiden Hill
+---
+*The Superstitions Project was created in April 2026 by Aiden Hill*
